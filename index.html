@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LAYOUT-3</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root {
+      /* Adjust this value to increase/decrease the overlap */
+      --hero-overlap: -95px;
+    }
+
+    .fixed-width {
+      width: 800px;
+      margin: auto;
+    }
+
+    /* Only apply overlap to the hero, not the whole row */
+    .enter-hero {
+      margin-top: var(--hero-overlap);
+      position: relative;
+      z-index: 5;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <div class="fixed-width my-3">
+    <div class="d-flex justify-content-center text-light">
+      <div class="bg-primary rounded d-flex justify-content-center align-items-center p-3"
+        style="height: 80px; width: 100%;">
+        <h2>Header</h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- FIRST TWO BOXES -->
+  <div class="fixed-width my-3">
+    <div class="d-flex gap-3 text-light">
+
+      <div class="rounded text-center p-3 " style="height:300px; width: 300px; background-color: #9eaadb;">
+        <h2>Hero</h2>
+      </div>
+
+      <div class="rounded text-center p-3" style="height:400px; width: 497px; background-color: orange;">
+        <h2>Main Content</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SECOND TWO BOXES (only HERO overlaps) -->
+  <div class="fixed-width my-3">
+    <div class="d-flex gap-3 text-light">
+
+      <div class="rounded text-center enter-hero p-3"
+        style="height:295px; width: 300px;background-color: rgba(0, 128, 0, 0.583);">
+        <h2>Sidebar</h2>
+      </div>
+
+      <div class="rounded text-center p-3" style="height:200px; width: 497px; background-color: gray;">
+        <h2>Extra Content</h2>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- LARGE BOX -->
+  <div class="fixed-width my-3">
+    <div class="d-flex gap-3">
+      <div class=" rounded p-3 text-center text-light"
+        style="height:100px; width: 100%; background-color: rgb(0, 128, 0);">
+        <h2>Related Images</h2>
+      </div>
+      <div class="rounded p-3 text-center text-light" style="height:100px; width: 300px; background-color: #db9e9e;">
+        <h2>Related Posts</h2>
+      </div>
+    </div>
+  </div>
+
+  <div class="fixed-width my-3">
+    <div class="d-flex justify-content-center text-light">
+      <div class="rounded d-flex justify-content-center align-items-center p-3"
+        style="height: 80px; width: 100%; background-color: orange;">
+        <h2>Footer</h2>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
